@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graper Labs Orchestra — AI audit kits that give a verdict, not praise</title>
+<meta name="description" content="Three audit kits for the things AI says are finished: a business plan, an agent team, a reference list. 100-point rubrics with hard caps, one verdict each. Free Lite, no email.">
+<meta property="og:title" content="Your AI says the plan is promising. This one says KILL.">
+<meta property="og:description" content="Our own marketing plan scored 35/100 and got KILL. Free Lite: 3 files, 10 minutes, no email.">
+<meta property="og:image" content="assets/before_after_comparison.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/before_after_comparison.png">
+<!--
+  DEPLOY NOTE (2026-12-11)
+  1) All free downloads point to GitHub release assets under
+     https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/<file>.zip
+     If the repository is created under a new org (decision D2), replace every
+     occurrence of "kgg2512/graper-labs-orchestra" and of "kgg2512.github.io/graper-labs-orchestra".
+  2) Upload before_after_comparison.png (1200x630) and before_after_comparison_ko.png
+     into assets/ next to this file.
+  3) Publish with GitHub Pages (branch main, folder /root or /docs).
+-->
+<style>
+  :root{
+    --bg:#0b0b0f; --card:#16161c; --card2:#1d1d25; --line:#30303a;
+    --text:#f0f0f4; --muted:#9a9ca6; --red:#ff5c5c; --red-soft:#ff8c82;
+    --green:#6edca0; --amber:#f0c060;
+    --max:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 20px}
+  header{padding:22px 0 18px; border-bottom:1px solid var(--line); position:sticky; top:0; background:rgba(11,11,15,.92); backdrop-filter:blur(8px); z-index:10}
+  .bar{display:flex; align-items:center; gap:16px}
+  .brand{font-weight:800; letter-spacing:.14em; font-size:13px; color:var(--muted); text-transform:uppercase}
+  .bar nav{margin-left:auto; display:flex; gap:18px; font-size:14px; color:var(--muted)}
+  .bar nav a{text-decoration:none}
+  .bar nav a:hover{color:var(--text)}
+  .lang{border:1px solid var(--line); background:transparent; color:var(--muted); font-size:13px; padding:5px 10px; border-radius:999px; cursor:pointer}
+  .lang:hover{color:var(--text); border-color:#4a4a58}
+  .hero{padding:64px 0 40px}
+  .kicker{color:var(--red-soft); font-size:13px; letter-spacing:.12em; text-transform:uppercase; font-weight:700}
+  h1{font-size:clamp(30px,5.4vw,52px); line-height:1.12; margin:14px 0 18px; letter-spacing:-.02em}
+  h1 .dim{color:var(--muted)}
+  .lede{font-size:clamp(16px,2.1vw,19px); color:#cfd0d8; max-width:62ch}
+  .hero .ko-line{margin-top:10px; color:var(--muted); font-size:16px}
+  .cta-row{display:flex; flex-wrap:wrap; gap:12px; margin-top:28px}
+  .btn{display:inline-block; padding:13px 20px; border-radius:10px; font-weight:700; text-decoration:none; font-size:15px; border:1px solid transparent}
+  .btn-primary{background:var(--red); color:#120407}
+  .btn-primary:hover{background:#ff7373}
+  .btn-ghost{border-color:var(--line); color:var(--text)}
+  .btn-ghost:hover{border-color:#5a5a6a}
+  .micro{margin-top:12px; color:var(--muted); font-size:13px}
+  section{padding:52px 0; border-top:1px solid var(--line)}
+  h2{font-size:clamp(22px,3.4vw,30px); margin:0 0 8px; letter-spacing:-.01em}
+  .sub{color:var(--muted); margin:0 0 26px; max-width:70ch}
+  .compare{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+  .panel{background:var(--card); border-radius:14px; padding:22px}
+  .panel.kit{border:2px solid var(--red)}
+  .panel .tag{font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); font-weight:700}
+  .panel.kit .tag{color:var(--red-soft)}
+  .quote{font-size:clamp(17px,2.4vw,22px); margin:14px 0 16px}
+  .small{color:var(--muted); font-size:14px}
+  .score{font-size:clamp(40px,8vw,64px); font-weight:800; line-height:1; margin:8px 0 4px}
+  .verdict{font-size:clamp(28px,6vw,44px); font-weight:800; color:var(--red); line-height:1; margin-bottom:16px}
+  ul.clean{list-style:none; padding:0; margin:0}
+  ul.clean li{position:relative; padding-left:18px; margin:8px 0; color:#d4d5dc}
+  ul.clean li:before{content:"–"; position:absolute; left:0; color:var(--muted)}
+  .lite-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+  .lite{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px}
+  .lite h3{margin:0 0 6px; font-size:17px}
+  .lite p{margin:0 0 16px; color:var(--muted); font-size:14px}
+  .dl{display:inline-block; font-weight:700; text-decoration:none; color:var(--red-soft); border-bottom:1px solid rgba(255,140,130,.4)}
+  .dl:hover{color:#fff}
+  .table-wrap{overflow-x:auto; border:1px solid var(--line); border-radius:12px}
+  table{width:100%; border-collapse:collapse; min-width:720px; font-size:14.5px}
+  th,td{text-align:left; padding:14px 16px; border-bottom:1px solid var(--line); vertical-align:top}
+  thead th{background:var(--card2); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+  tbody tr:last-child td{border-bottom:0}
+  td .name{font-weight:700; display:block; margin-bottom:3px}
+  td .v{color:var(--muted); font-size:13px}
+  .price{white-space:nowrap; font-weight:700}
+  .buy{white-space:nowrap}
+  .buy a{color:var(--red-soft); text-decoration:none; font-weight:700}
+  .case{background:linear-gradient(180deg,#16161c,#121217); border:1px solid var(--line); border-radius:14px; padding:26px}
+  .case .row{display:flex; flex-wrap:wrap; gap:26px; align-items:center}
+  .case .big{font-size:clamp(36px,7vw,56px); font-weight:800; line-height:1}
+  .case .big span{color:var(--red)}
+  .notfor{display:grid; grid-template-columns:repeat(2,1fr); gap:10px 26px}
+  .notfor div{color:var(--muted); font-size:14.5px; padding-left:18px; position:relative}
+  .notfor div:before{content:"×"; position:absolute; left:0; color:var(--red)}
+  footer{padding:36px 0 56px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+  footer p{margin:6px 0; max-width:86ch}
+  html[data-lang="en"] .ko{display:none}
+  html[data-lang="ko"] .en{display:none}
+  @media (max-width:760px){
+    .compare{grid-template-columns:1fr}
+    .lite-grid{grid-template-columns:1fr}
+    .notfor{grid-template-columns:1fr}
+    .bar nav{display:none}
+    .hero{padding:44px 0 30px}
+    section{padding:42px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <span class="brand">Graper Labs Orchestra</span>
+    <nav>
+      <a href="#lite">Free Lite</a>
+      <a href="#kits">Kits</a>
+      <a href="#case">35/100 case</a>
+    </nav>
+    <button class="lang" id="langBtn" type="button" aria-label="Switch language">한국어</button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker en">Audit kits for work AI says is finished</div>
+    <div class="kicker ko">AI가 “끝났다”고 말하는 일을 검토하는 킷</div>
+    <h1 class="en">Your AI says the plan is promising.<br><span class="dim">This one says KILL.</span></h1>
+    <h1 class="ko">AI는 “좋은 계획”이라고 말합니다.<br><span class="dim">이 킷은 KILL이라고 말합니다.</span></h1>
+    <p class="lede en">Three audit kits for the three things AI produces and nobody checks: the business plan, the agent team, the reference list. Each one scores 100 points with hard caps, so one fatal flaw cannot be averaged away by nine strengths — and ends with exactly one verdict.</p>
+    <p class="lede ko">AI가 만들어 놓고 아무도 검토하지 않는 세 가지 — 사업계획서, 에이전트 팀, 참고문헌 — 을 감사하는 킷 3종입니다. 100점 루브릭에 상한을 두어 치명 결함 하나가 장점 아홉 개에 묻히지 않게 하고, 마지막에 판정을 하나만 냅니다.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#lite"><span class="en">Get the free Lite</span><span class="ko">무료 Lite 받기</span></a>
+      <a class="btn btn-ghost" href="#case"><span class="en">See the 35/100 case</span><span class="ko">35점 KILL 사례 보기</span></a>
+    </div>
+    <p class="micro en">Free Lite: 3 files, about 10 minutes, no email, no account.</p>
+    <p class="micro ko">무료 Lite: 파일 3개, 약 10분, 이메일·계정 없음.</p>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="wrap">
+    <h2 class="en">Same plan. Two answers.</h2>
+    <h2 class="ko">같은 계획서, 두 개의 답</h2>
+    <p class="sub en">We ran our own marketing plan through the plan kit. Left is what a general assistant says to almost every plan. Right is what the kit returned, with the arithmetic that produced it.</p>
+    <p class="sub ko">우리 마케팅 계획서를 1호 킷에 그대로 넣었습니다. 왼쪽은 일반 AI가 거의 모든 계획서에 하는 말이고, 오른쪽은 킷이 산수와 함께 돌려준 결과입니다.</p>
+    <div class="compare">
+      <div class="panel">
+        <div class="tag en">General AI review</div>
+        <div class="tag ko">일반 AI 리뷰</div>
+        <p class="quote en">“This is a promising concept with strong potential. Execution will be the key.”</p>
+        <p class="quote ko">“좋은 접근입니다. 다만 실행이 관건입니다.”</p>
+        <p class="small en">No score. No test. Nothing to change.</p>
+        <p class="small ko">점수 없음 · 테스트 없음 · 고칠 이유 없음</p>
+      </div>
+      <div class="panel kit">
+        <div class="tag en">Adversarial Plan Re-Teamer</div>
+        <div class="tag ko">적대적 검토 킷 (1호)</div>
+        <div class="score">35/100</div>
+        <div class="verdict">KILL</div>
+        <ul class="clean en">
+          <li>6 channels, 14 days, 5 new accounts — the calendar does not fit.</li>
+          <li>The goal assumed Discover unlocks at 5 sales. It needs a $100 net balance plus a ~3-week review.</li>
+          <li>4.5% paid conversion assumed for a product with zero reviews.</li>
+        </ul>
+        <ul class="clean ko">
+          <li>14일 안에 채널 6개·신규 계정 5개 — 산수가 성립하지 않음.</li>
+          <li>Discover 해금은 판매 5건이 아니라 순수령 $100 + 약 3주 심사.</li>
+          <li>리뷰 0건 제품에 유료 전환 4.5%를 가정.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="micro en">Our plan, our kit. A worked example, not a client. Full write-up: <a class="dl" href="https://github.com/kgg2512/graper-labs-orchestra/blob/main/CASE_STUDY_35_KILL.md">CASE_STUDY_35_KILL.md</a></p>
+    <p class="micro ko">우리 계획서를 우리 킷에 돌린 결과입니다. 고객 사례가 아닙니다. 전문: <a class="dl" href="https://github.com/kgg2512/graper-labs-orchestra/blob/main/CASE_STUDY_35_KILL.md">CASE_STUDY_35_KILL.md</a></p>
+  </div>
+</section>
+
+<section id="lite">
+  <div class="wrap">
+    <h2 class="en">Free Lite — no email, no account</h2>
+    <h2 class="ko">무료 Lite — 이메일도 계정도 없이</h2>
+    <p class="sub en">Each Lite is three files: a 10-minute triage prompt, a one-page rubric, one sample. Download the ZIP, open the prompt in Claude, ChatGPT, Gemini or Cursor, paste your document underneath. If it is useful, the full kit is $14.99; if it is not, you lost ten minutes.</p>
+    <p class="sub ko">Lite는 파일 3개입니다. 10분 트리아지 프롬프트 1장, 루브릭 1장, 샘플 1건. ZIP을 풀어 프롬프트를 Claude·ChatGPT·Gemini·Cursor에 붙이고, 그 아래에 문서를 붙이면 끝. 쓸 만하면 전체판이 $14.99, 아니면 10분만 잃습니다.</p>
+    <div class="lite-grid">
+      <div class="lite">
+        <h3>Plan Review Lite</h3>
+        <p>Verdict: GO / PIVOT / KILL<br>3 files · 10 min</p>
+        <a class="dl" href="https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/red-team-kit-lite-v1.0.zip">Download ZIP</a>
+      </div>
+      <div class="lite">
+        <h3>Agent Ops Lite</h3>
+        <p>Verdict: SHIP / HARDEN / REBUILD<br>3 files · 10 min</p>
+        <a class="dl" href="https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/multi-agent-ops-kit-lite-v1.0.zip">Download ZIP</a>
+      </div>
+      <div class="lite">
+        <h3>Citation Audit Lite</h3>
+        <p>Verdict: CLEARED / CONDITIONAL / HOLD<br>3 files · 10 min</p>
+        <a class="dl" href="https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/citation-audit-kit-lite-v1.0.zip">Download ZIP</a>
+      </div>
+    </div>
+    <p class="micro en">Installed from a terminal? <code>npx skills add kgg2512/graper-labs-orchestra</code></p>
+    <p class="micro ko">터미널에서 설치하려면 <code>npx skills add kgg2512/graper-labs-orchestra</code></p>
+  </div>
+</section>
+
+<section id="kits">
+  <div class="wrap">
+    <h2 class="en">Three kits, three verdict vocabularies</h2>
+    <h2 class="ko">킷 3종, 판정 어휘 3종</h2>
+    <p class="sub en">Buy one, or the suite. The free Lite of each kit is the first pass of the same rubric — the full kit adds the frameworks, the situation prompts, the complete worked examples with the arithmetic, and the output discipline.</p>
+    <p class="sub ko">하나만 사도 되고, 번들로 묶어도 됩니다. 각 킷의 무료 Lite는 같은 루브릭의 1차 통과이고, 전체판은 프레임워크·상황별 프롬프트·계산이 공개된 적용 사례·출력 규율을 더합니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Kit / 킷</th>
+            <th>What it audits / 감사 대상</th>
+            <th>Verdict / 판정</th>
+            <th>Files / 파일</th>
+            <th>Price / 가격</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="name">01 · Adversarial Plan Re-Teamer</span><span class="v">Business plans, pitch decks, grant applications</span></td>
+            <td>Rebuilds unit economics to net take-home, reverse-engineers your forecast down to human behaviour, caps the score so one fatal flaw outranks nine strengths.</td>
+            <td>GO / PIVOT / KILL</td>
+            <td>9</td>
+            <td class="price">$14.99</td>
+            <td class="buy"><a href="https://kggrove.gumroad.com/l/red-team-kit">Gumroad →</a></td>
+          </tr>
+          <tr>
+            <td><span class="name">02 · Multi-Agent Ops Kit</span><span class="v">The agent team you already shipped</span></td>
+            <td>Role contracts, handoff caps, permission gates, and 24 tests that inject real failures: loops, orphan tasks, gate bypasses, fabricated results, retry storms.</td>
+            <td>SHIP / HARDEN / REBUILD</td>
+            <td>11</td>
+            <td class="price">$14.99</td>
+            <td class="buy"><a href="https://kggrove.gumroad.com/l/multi-agent-ops-kit">Gumroad →</a></td>
+          </tr>
+          <tr>
+            <td><span class="name">03 · Citation Audit Kit</span><span class="v">Papers, reports, AI-drafted text</span></td>
+            <td>DOI resolution, quote fidelity, statistics, retractions, 12 fabrication types. No snippet, no verified — an unopened source stays UNCHECKED.</td>
+            <td>CLEARED / CONDITIONAL / HOLD</td>
+            <td>10</td>
+            <td class="price">$14.99</td>
+            <td class="buy"><a href="https://kggrove.gumroad.com/l/citation-audit-kit">Gumroad →</a></td>
+          </tr>
+          <tr>
+            <td><span class="name">AI Audit Suite · all three</span><span class="v">Same 30 files, one purchase</span></td>
+            <td>The three kits above, plus BUNDLE_START_HERE. English and Korean for every kit, free 1.x updates.</td>
+            <td>All three</td>
+            <td>30</td>
+            <td class="price">$29.99 <span class="v">($44.97 separately)</span></td>
+            <td class="buy"><a href="https://kggrove.gumroad.com/l/ai-audit-suite">Gumroad →</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="micro en">Every purchase: 14-day refund, no questions. No login, no subscription, no upsell inside.</p>
+    <p class="micro ko">모든 구매: 14일 무조건 환불. 로그인·구독·내부 추가 결제 없음.</p>
+  </div>
+</section>
+
+<section id="case">
+  <div class="wrap">
+    <h2 class="en">The case: our own plan, 35/100, KILL</h2>
+    <h2 class="ko">사례: 우리 계획서, 35점, KILL</h2>
+    <div class="case">
+      <div class="row">
+        <div class="big">35<span>/100</span></div>
+        <div style="flex:1; min-width:260px">
+          <p class="sub en" style="margin:0">A 14-day, 6-channel marketing plan with five brand-new accounts. The kit kept the product and killed the plan: the account arithmetic, a wrong unlock condition for Gumroad Discover, and a conversion rate 1.5–4.5× the cited norm. The rebuilt plan runs 28 days, two channels, and starts with five real documents reviewed instead of a launch.</p>
+          <p class="sub ko" style="margin:0">14일·6채널·신규 계정 5개짜리 마케팅 계획이었습니다. 킷은 제품을 살리고 계획을 죽였습니다 — 계정 산수, Gumroad Discover 해금 조건에 대한 오해, 통상치의 1.5~4.5배인 전환율. 다시 세운 계획은 28일·2채널이고, 런칭 대신 실제 문서 5건 검토로 시작합니다.</p>
+        </div>
+      </div>
+      <p style="margin:18px 0 0"><a class="dl" href="https://github.com/kgg2512/graper-labs-orchestra/blob/main/CASE_STUDY_35_KILL.md"><span class="en">Read the full case study (scores, findings, sources) →</span><span class="ko">전체 사례 읽기 (점수·지적·출처) →</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section id="notfor">
+  <div class="wrap">
+    <h2 class="en">Who this is not for</h2>
+    <h2 class="ko">이런 분에게는 아닙니다</h2>
+    <div class="notfor">
+      <div class="en">You want a research assistant — the citation kit does not find literature.</div>
+      <div class="en">You want peer review of the science — it checks whether the source supports the sentence.</div>
+      <div class="en">You want a plagiarism checker — different tool, different question.</div>
+      <div class="en">You will not turn on web access — everything stays UNCHECKED, honestly and uselessly.</div>
+      <div class="ko">연구 보조 도구를 원하는 분 — 인용 킷은 문헌을 찾지 않습니다.</div>
+      <div class="ko">과학적 동료심사를 원하는 분 — 출처가 문장을 지지하는지만 봅니다.</div>
+      <div class="ko">표절 검사기를 원하는 분 — 다른 도구, 다른 질문입니다.</div>
+      <div class="ko">웹 접근을 켜지 않을 분 — 전부 UNCHECKED로 남습니다. 정직하지만 쓸모없습니다.</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="en"><strong>Graper Labs Orchestra</strong> · Audit kits that refuse to flatter. Worked examples inside the kits are fictional test cases, labeled as such — not clients, not customer results. Nothing here is legal, tax, or investment advice.</p>
+    <p class="ko"><strong>Graper Labs Orchestra</strong> · 아부하지 않는 검토 킷. 킷 안의 적용 사례는 가상 테스트 케이스이며 그렇게 표시되어 있습니다. 고객 사례·실적 수치가 아닙니다. 법률·세무·투자 자문이 아닙니다.</p>
+    <p><a class="dl" href="https://kggrove.gumroad.com">Store</a> · <a class="dl" href="https://github.com/kgg2512/graper-labs-orchestra">GitHub</a></p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var root = document.documentElement;
+    var btn = document.getElementById('langBtn');
+    var saved = null;
+    try { saved = localStorage.getItem('glo-lang'); } catch (e) {}
+    if (!saved) {
+      saved = (navigator.language || '').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en';
+    }
+    function apply(lang){
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang);
+      btn.textContent = lang === 'en' ? '한국어' : 'English';
+      try { localStorage.setItem('glo-lang', lang); } catch (e) {}
+    }
+    apply(saved);
+    btn.addEventListener('click', function(){
+      apply(root.getAttribute('data-lang') === 'en' ? 'ko' : 'en');
+    });
+  })();
+</script>
+</body>
+</html>
