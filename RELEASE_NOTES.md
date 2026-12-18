@@ -87,3 +87,45 @@ Lite v1.0 stays downloadable from the `v1.0.0` release and the v1.0.0 tag.
 - Agent Ops full: https://kggrove.gumroad.com/l/multi-agent-ops-kit ($14.99)
 - Citation Audit full: https://kggrove.gumroad.com/l/citation-audit-kit ($14.99)
 - All three: https://kggrove.gumroad.com/l/ai-audit-suite ($29.99)
+
+---
+
+# Release notes — v1.2.0 (2026-12-19)
+
+Kit 04 joins the repository: the **Zero-Cost Bot Builder Kit** — approval-gated automation bots on
+tools you already own (Claude Code, Codex CLI, Cursor, or ChatGPT + cron / GitHub Actions), for $0
+in new spend.
+
+## What's new
+
+- **Bot Builder Lite (free) — `bot-builder-lite-v1.0.0.zip`** (4 files, 11,568 B): `SKILL.md`,
+  `templates/SPEC_TEMPLATE.md`, `templates/BUILD_CHECKLIST.md`, `README.md`. One-page skill: one-line
+  job → approval boundary table → offline deterministic tests (exit codes 0 / 1 / 2) → Approval
+  Packet gate (APPROVE / REVISE / BLOCK).
+- **Skill** — `skills/bot-builder/SKILL.md`, installed with `npx skills add kgg2512/graper-labs-orchestra`.
+- **Full Kit — $14.99 on Gumroad** → https://kggrove.gumroad.com/l/bot-builder-kit — 36 files: full
+  skill, 8 templates, scaffold `new_case.py` + 12 tests, 3 working example bots (URL health monitor,
+  price watch, RSS watch — 18 files), 6 references.
+- **README and landing page** now include Kit 04.
+
+## Assets
+
+| Asset | Size | SHA-256 | Contents |
+|---|---:|---|---|
+| `bot-builder-lite-v1.0.0.zip` | 11,568 B | `20f47451506212423e462fac5abc32dc732863d5e9da7e746144da3421ec72a5` | `README.md`, `SKILL.md`, `templates/SPEC_TEMPLATE.md`, `templates/BUILD_CHECKLIST.md` |
+| `red-team-kit-lite-v1.1.zip` | 8,618 B | `38dbdc9bc15a3c5874e19d6730b1b645426972e0b3d6b08224950be62803a6ea` | unchanged — `LITE_PROMPT.md`, `lite-rubric.md`, `SAMPLE_REVIEW.md` |
+| `multi-agent-ops-kit-lite-v1.1.zip` | 7,139 B | `0e979a107252c083d6f83423d8af8cd78152aa495c9a67fbedd8fb7abf1c6ecc` | unchanged — `LITE_PROMPT.md`, `lite-rubric.md`, `SAMPLE_AUDIT.md` |
+| `citation-audit-kit-lite-v1.1.zip` | 7,176 B | `1e8f817212f361e11dfa4bd7d472210af196f6908b0058e43e0c4ab7c2d6957f` | unchanged — `LITE_PROMPT.md`, `lite-rubric.md`, `SAMPLE_AUDIT.md` |
+| `SHA256SUMS.txt` | — | — | SHA-256 of all four ZIPs |
+
+All three v1.1 audit-kit ZIPs are re-attached to v1.2.0 unchanged, so every
+`releases/latest/download/` link for Kits 01–03 keeps resolving. `SHA256SUMS.txt` now covers all
+four ZIPs (sorted by file name).
+
+## Upgrade paths
+
+- Bot Builder full: https://kggrove.gumroad.com/l/bot-builder-kit ($14.99)
+- Plan Review full: https://kggrove.gumroad.com/l/red-team-kit ($14.99; $9.99 with code `FIRST` for new customers, first 20 uses, until 18 January 2027)
+- Agent Ops full: https://kggrove.gumroad.com/l/multi-agent-ops-kit ($14.99)
+- Citation Audit full: https://kggrove.gumroad.com/l/citation-audit-kit ($14.99)
+- All three audit kits: https://kggrove.gumroad.com/l/ai-audit-suite ($29.99)

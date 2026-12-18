@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Graper Labs Orchestra — AI audit kits that give a verdict, not praise</title>
-<meta name="description" content="Three audit kits for the things AI says are finished: a business plan, an agent team, a reference list. 100-point rubrics with hard caps, one verdict each. Free Lite, no email.">
+<title>Graper Labs Orchestra — audit kits and bot kits that give a verdict, not praise</title>
+<meta name="description" content="Three audit kits for the things AI says are finished — a business plan, an agent team, a reference list — plus the Zero-Cost Bot Builder Kit for approval-gated automation bots. 100-point rubrics with hard caps, one verdict each. Free Lite, no email.">
 <meta property="og:title" content="Your AI says the plan is promising. This one says KILL.">
 <meta property="og:description" content="Our own marketing plan scored 35/100 and got KILL. Free Lite: 3 files, 10 minutes, no email.">
 <meta property="og:image" content="assets/before_after_comparison.png">
@@ -117,6 +117,7 @@
     <span class="brand">Graper Labs Orchestra</span>
     <nav>
       <a href="#lite">Free Lite</a>
+      <a href="#bot-builder">Bot Builder</a>
       <a href="#kits">Kits</a>
       <a href="#case">35/100 case</a>
     </nav>
@@ -132,8 +133,8 @@
     <div class="kicker ko">AI가 “끝났다”고 말하는 일을 검토하는 킷</div>
     <h1 class="en">Your AI says the plan is promising.<br><span class="dim">This one says KILL.</span></h1>
     <h1 class="ko">AI는 “좋은 계획”이라고 말합니다.<br><span class="dim">이 킷은 KILL이라고 말합니다.</span></h1>
-    <p class="lede en">Three audit kits for the three things AI produces and nobody checks: the business plan, the agent team, the reference list. Each one scores 100 points with hard caps, so one fatal flaw cannot be averaged away by nine strengths — and ends with exactly one verdict.</p>
-    <p class="lede ko">AI가 만들어 놓고 아무도 검토하지 않는 세 가지 — 사업계획서, 에이전트 팀, 참고문헌 — 을 감사하는 킷 3종입니다. 100점 루브릭에 상한을 두어 치명 결함 하나가 장점 아홉 개에 묻히지 않게 하고, 마지막에 판정을 하나만 냅니다.</p>
+    <p class="lede en">Three audit kits for the three things AI produces and nobody checks: the business plan, the agent team, the reference list. Each one scores 100 points with hard caps, so one fatal flaw cannot be averaged away by nine strengths — and ends with exactly one verdict. New in v1.2: the Zero-Cost Bot Builder Kit turns one line of intent into an approval-gated automation bot on tools you already own — Lite is free, the full kit is $14.99.</p>
+    <p class="lede ko">AI가 만들어 놓고 아무도 검토하지 않는 세 가지 — 사업계획서, 에이전트 팀, 참고문헌 — 을 감사하는 킷 3종입니다. 100점 루브릭에 상한을 두어 치명 결함 하나가 장점 아홉 개에 묻히지 않게 하고, 마지막에 판정을 하나만 냅니다. v1.2 신규: Zero-Cost Bot Builder Kit는 이미 쓰는 도구 위에서 한 줄 의도를 승인 게이트가 붙은 자동화 봇으로 바꿉니다 — Lite는 무료, 전체판은 $14.99.</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="#lite"><span class="en">Get the free Lite</span><span class="ko">무료 Lite 받기</span></a>
       <a class="btn btn-ghost" href="#case"><span class="en">See the 35/100 case</span><span class="ko">35점 KILL 사례 보기</span></a>
@@ -208,12 +209,42 @@
   </div>
 </section>
 
+<section id="bot-builder">
+  <div class="wrap">
+    <div class="kicker en">New in v1.2 — Zero-Cost Bot Builder Kit</div>
+    <div class="kicker ko">v1.2 신규 — Zero-Cost Bot Builder Kit</div>
+    <h2 class="en">Build bots that stop and ask before they touch anything.</h2>
+    <h2 class="ko">손대기 전에 멈추고 먼저 묻는 봇을 만드세요.</h2>
+    <p class="sub en">A $0 alternative to subscription bot builders like GrokBot Builder — built on the tools you already run: Claude Code, Codex CLI, Cursor, or ChatGPT + cron / GitHub Actions. One line of intent becomes a small automation bot with a written job, an approval boundary table, offline deterministic tests (exit codes 0 / 1 / 2), and an Approval Packet that stops and waits for your yes: <strong>APPROVE / REVISE / BLOCK</strong>.</p>
+    <p class="sub ko">GrokBot Builder 같은 구독형 봇 빌더의 $0 대안 — 이미 쓰는 도구(Claude Code·Codex CLI·Cursor·ChatGPT + cron / GitHub Actions) 위에서 돌립니다. 한 줄 의도가 직무 정의, 승인 경계 표, 오프라인 결정적 테스트(종료 코드 0 / 1 / 2), 그리고 당신의 “네”를 기다리는 Approval Packet(<strong>APPROVE / REVISE / BLOCK</strong>)을 가진 작은 봇이 됩니다.</p>
+    <div class="lite-grid">
+      <div class="lite">
+        <h3>Bot Builder Lite — $0</h3>
+        <p>4 files · about 10 min · no email<br><code>SKILL.md</code> · SPEC template · build checklist · README</p>
+        <a class="dl" href="https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/bot-builder-lite-v1.0.0.zip">Download ZIP</a>
+      </div>
+      <div class="lite">
+        <h3>Full Kit — $14.99</h3>
+        <p>36 files · 3 working example bots · scaffold + 12 tests<br>6 references · 5 trigger templates</p>
+        <a class="dl" href="https://kggrove.gumroad.com/l/bot-builder-kit">Gumroad →</a>
+      </div>
+      <div class="lite">
+        <h3>Install as a skill</h3>
+        <p><code>npx skills add kgg2512/graper-labs-orchestra</code><br>or copy <code>skills/bot-builder/SKILL.md</code> into Claude Code, Codex CLI, or Cursor.</p>
+        <a class="dl" href="https://github.com/kgg2512/graper-labs-orchestra/tree/main/skills/bot-builder">skills/bot-builder →</a>
+      </div>
+    </div>
+    <p class="micro en">What it is not: not a no-code hosted platform, not an autonomous agent, not a model subscription. Zero-cost means no new spend with tools and free tiers you already have. <a class="dl" href="https://kggrove.gumroad.com/l/bot-builder-kit">Full Kit on Gumroad →</a></p>
+    <p class="micro ko">이런 게 아닙니다: 노코드 호스팅 플랫폼, 자율 에이전트, 모델 구독. ‘0원’은 이미 가진 도구와 무료 티어 안에서 새 지출이 없다는 뜻입니다. <a class="dl" href="https://kggrove.gumroad.com/l/bot-builder-kit">Gumroad에서 Full Kit 보기 →</a></p>
+  </div>
+</section>
+
 <section id="kits">
   <div class="wrap">
-    <h2 class="en">Three kits, three verdict vocabularies</h2>
-    <h2 class="ko">킷 3종, 판정 어휘 3종</h2>
-    <p class="sub en">Buy one, or the suite. The free Lite of each kit is the first pass of the same rubric — the full kit adds the frameworks, the situation prompts, the complete worked examples with the arithmetic, and the output discipline.</p>
-    <p class="sub ko">하나만 사도 되고, 번들로 묶어도 됩니다. 각 킷의 무료 Lite는 같은 루브릭의 1차 통과이고, 전체판은 프레임워크·상황별 프롬프트·계산이 공개된 적용 사례·출력 규율을 더합니다.</p>
+    <h2 class="en">Four kits, four verdict vocabularies</h2>
+    <h2 class="ko">킷 4종, 판정 어휘 4종</h2>
+    <p class="sub en">Buy one, or the AI Audit Suite (kits 01–03). The free Lite of each kit is the first pass — the full kit adds the frameworks, the situation prompts, the complete worked examples with the arithmetic, and the output discipline.</p>
+    <p class="sub ko">하나만 사도 되고, 번들(AI Audit Suite, 킷 01~03)로 묶어도 됩니다. 각 킷의 무료 Lite는 1차 통과이고, 전체판은 프레임워크·상황별 프롬프트·계산이 공개된 적용 사례·출력 규율을 더합니다.</p>
     <div class="table-wrap">
       <table>
         <thead>
@@ -252,8 +283,16 @@
             <td class="buy"><a href="https://kggrove.gumroad.com/l/citation-audit-kit">Gumroad →</a></td>
           </tr>
           <tr>
+            <td><span class="name">04 · Zero-Cost Bot Builder Kit</span><span class="v">Approval-gated automation bots on tools you already own</span></td>
+            <td>One-line job, approval boundary table, offline deterministic tests, exit-code contract 0 / 1 / 2, and an Approval Packet gate. 3 working example bots, scaffold + 12 tests, 6 references.</td>
+            <td>APPROVE / REVISE / BLOCK</td>
+            <td>36</td>
+            <td class="price">$14.99 <span class="v">(Bot Builder Lite: $0)</span></td>
+            <td class="buy"><a href="https://kggrove.gumroad.com/l/bot-builder-kit">Gumroad →</a></td>
+          </tr>
+          <tr>
             <td><span class="name">AI Audit Suite · all three</span><span class="v">Same 30 files, one purchase</span></td>
-            <td>The three kits above, plus BUNDLE_START_HERE. English and Korean for every kit, free 1.x updates.</td>
+            <td>The three audit kits (01–03), plus BUNDLE_START_HERE. English and Korean for every kit, free 1.x updates.</td>
             <td>All three</td>
             <td>30</td>
             <td class="price">$29.99 <span class="v">($44.97 separately)</span></td>
@@ -293,10 +332,14 @@
       <div class="en">You want peer review of the science — it checks whether the source supports the sentence.</div>
       <div class="en">You want a plagiarism checker — different tool, different question.</div>
       <div class="en">You will not turn on web access — everything stays UNCHECKED, honestly and uselessly.</div>
+      <div class="en">You want a no-code hosted bot builder — the Bot Builder kit is files, specs, tests, and triggers you own.</div>
+      <div class="en">Not legal, tax, or investment advice.</div>
       <div class="ko">연구 보조 도구를 원하는 분 — 인용 킷은 문헌을 찾지 않습니다.</div>
       <div class="ko">과학적 동료심사를 원하는 분 — 출처가 문장을 지지하는지만 봅니다.</div>
       <div class="ko">표절 검사기를 원하는 분 — 다른 도구, 다른 질문입니다.</div>
       <div class="ko">웹 접근을 켜지 않을 분 — 전부 UNCHECKED로 남습니다. 정직하지만 쓸모없습니다.</div>
+      <div class="ko">노코드 호스팅 봇 빌더를 원하는 분 — Bot Builder 킷은 내가 소유한 파일·스펙·테스트·트리거입니다.</div>
+      <div class="ko">법률·세무·투자 자문이 아닙니다.</div>
     </div>
   </div>
 </section>
