@@ -6,6 +6,12 @@ AI says the plan is promising, the agents report "done", and the reference list 
 repository holds the **free Lite versions** of three kits that audit each of those, the **case study**
 of the first kit running on the author's own marketing plan, and the **landing page**.
 
+**Start free** → [Plan Review Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/red-team-kit-lite-v1.1.zip) · [Agent Ops Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/multi-agent-ops-kit-lite-v1.1.zip) · [Citation Audit Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/citation-audit-kit-lite-v1.1.zip)
+— three files each, no email, no account.
+
+**Upgrade** → [Full kits, $14.99 each](https://kggrove.gumroad.com) · [AI Audit Suite, $29.99](https://kggrove.gumroad.com/l/ai-audit-suite) (all three, list $44.97)
+**Launch offer (new customers)** → $5 off the Adversarial Plan Re-Teamer: **$9.99 with code `FIRST`** — first 20 uses, until 18 January 2027 · [apply it](https://kggrove.gumroad.com/l/red-team-kit/FIRST)
+
 - **Plan Review** — GO / PIVOT / KILL
 - **Agent Ops** — SHIP / HARDEN / REBUILD
 - **Citation Audit** — CLEARED / CONDITIONAL / HOLD
@@ -17,11 +23,14 @@ strengths, and ends with exactly one verdict.
 
 Each ZIP holds three files: a 10-minute triage prompt, a one-page rubric, and one sample.
 
+Lite v1.1 (2026-12-19) keeps the same three files and adds the upgrade path inside each one: what
+the Full Kit adds, the launch offer, and the suite link. Lite v1.0 stays archived at the v1.0.0 release.
+
 | Kit | Download | Files |
 |---|---|---|
-| Plan Review Lite | [red-team-kit-lite-v1.0.zip](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/red-team-kit-lite-v1.0.zip) | `LITE_PROMPT.md` · `lite-rubric.md` · `SAMPLE_REVIEW.md` |
-| Agent Ops Lite | [multi-agent-ops-kit-lite-v1.0.zip](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/multi-agent-ops-kit-lite-v1.0.zip) | `LITE_PROMPT.md` · `lite-rubric.md` · `SAMPLE_AUDIT.md` |
-| Citation Audit Lite | [citation-audit-kit-lite-v1.0.zip](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/citation-audit-kit-lite-v1.0.zip) | `LITE_PROMPT.md` · `lite-rubric.md` · `SAMPLE_AUDIT.md` |
+| Plan Review Lite | [red-team-kit-lite-v1.1.zip](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/red-team-kit-lite-v1.1.zip) | `LITE_PROMPT.md` · `lite-rubric.md` · `SAMPLE_REVIEW.md` |
+| Agent Ops Lite | [multi-agent-ops-kit-lite-v1.1.zip](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/multi-agent-ops-kit-lite-v1.1.zip) | `LITE_PROMPT.md` · `lite-rubric.md` · `SAMPLE_AUDIT.md` |
+| Citation Audit Lite | [citation-audit-kit-lite-v1.1.zip](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/citation-audit-kit-lite-v1.1.zip) | `LITE_PROMPT.md` · `lite-rubric.md` · `SAMPLE_AUDIT.md` |
 
 Unzip, open `LITE_PROMPT.md`, paste the prompt into Claude, ChatGPT, Gemini, Cursor or Perplexity,
 then paste your document underneath. Ten minutes, one verdict.
@@ -53,7 +62,7 @@ Read the full write-up — score table, findings, dated sources, and what it doe
 | [Citation Audit Kit](https://kggrove.gumroad.com/l/citation-audit-kit) | 12 fabrication types, 12 source protocols, evidence log, corrected references, 3 worked audits, EN + KO, 10 files | $14.99 |
 | [AI Audit Suite](https://kggrove.gumroad.com/l/ai-audit-suite) | All three kits, 30 files, one purchase | $29.99 (33% off) |
 
-Every purchase: 14-day refund, no questions. No login, no subscription, no upsell inside.
+Every purchase: 14-day refund, no questions. No login, no subscription, no upsell inside the paid kit files.
 
 ## What this is not
 
@@ -72,7 +81,7 @@ README.md                     this file
 CASE_STUDY_35_KILL.md         the 35/100 case, public version
 RELEASE_NOTES.md              what is in each release
 LICENSE.md                    terms for the free files
-lite/                         the three Lite ZIPs (same assets as the release)
+lite/                         the three Lite ZIPs, v1.1 (same assets as the release)
 skills/                       SKILL.md per kit, for `npx skills add`
 docs/                         landing page served by GitHub Pages
 ```

@@ -60,3 +60,5 @@ paywalled source and will not pretend it did. `NOT FOUND` is not an accusation.
 Free to use on the user's own documents, including client work. Not for resale or redistribution.
 Full version (12 fabrication types, 12 source protocols, evidence log, corrected references, 3 worked
 audits, EN + KO): https://kggrove.gumroad.com/l/citation-audit-kit
+All three kits in one purchase — AI Audit Suite, $29.99 (list $44.97): https://kggrove.gumroad.com/l/ai-audit-suite
+Also planning something new? The Adversarial Plan Re-Teamer is $9.99 instead of $14.99 for new customers with code FIRST (first 20 uses, until 18 January 2027): https://kggrove.gumroad.com/l/red-team-kit/FIRST

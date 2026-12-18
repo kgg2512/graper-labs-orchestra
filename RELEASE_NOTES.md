@@ -50,3 +50,40 @@ Skills are at `skills/adversarial-plan-review`, `skills/agent-ops-audit`, `skill
 - Agent Ops full: https://kggrove.gumroad.com/l/multi-agent-ops-kit ($14.99)
 - Citation Audit full: https://kggrove.gumroad.com/l/citation-audit-kit ($14.99)
 - All three: https://kggrove.gumroad.com/l/ai-audit-suite ($29.99)
+
+---
+
+# Release notes — Lite v1.1 (2026-12-19)
+
+Same three files per kit, now with the upgrade path inside. No change to the prompts, rubrics or
+samples: the only edits are the links and the upgrade block at the end of each file.
+
+## What changed
+
+- **Fixed the broken CTA.** Lite v1.0 shipped three `Full kit: $14.99 → [link]` placeholders in the
+  Plan Review Lite files. All three now point to the Gumroad product page.
+- **Added the Full Kit comparison to all three kits.** Multi-Agent Ops Lite and Citation Audit Lite
+  had no link and no price anywhere in the ZIP. Every file now ends with a Lite vs Full table, the
+  product link, and the AI Audit Suite link.
+- **Launch offer on Kit 01.** Adversarial Plan Re-Teamer is $9.99 instead of $14.99 for new customers
+  with code `FIRST` (first 20 uses, until 18 January 2027):
+  https://kggrove.gumroad.com/l/red-team-kit/FIRST
+- **Cross-sell between kits.** Agent Ops and Citation Audit point to the Suite and to the Kit 01
+  launch offer. Prices of Kits 02, 03 and the Suite ($14.99 / $29.99) are unchanged.
+
+## Assets
+
+| Asset | Size | SHA-256 | Contents |
+|---|---:|---|---|
+| `red-team-kit-lite-v1.1.zip` | 8,618 B | `38dbdc9bc15a3c5874e19d6730b1b645426972e0b3d6b08224950be62803a6ea` | `LITE_PROMPT.md`, `lite-rubric.md`, `SAMPLE_REVIEW.md` |
+| `multi-agent-ops-kit-lite-v1.1.zip` | 7,139 B | `0e979a107252c083d6f83423d8af8cd78152aa495c9a67fbedd8fb7abf1c6ecc` | `LITE_PROMPT.md`, `lite-rubric.md`, `SAMPLE_AUDIT.md` |
+| `citation-audit-kit-lite-v1.1.zip` | 7,176 B | `1e8f817212f361e11dfa4bd7d472210af196f6908b0058e43e0c4ab7c2d6957f` | `LITE_PROMPT.md`, `lite-rubric.md`, `SAMPLE_AUDIT.md` |
+
+Lite v1.0 stays downloadable from the `v1.0.0` release and the v1.0.0 tag.
+
+## Upgrade paths
+
+- Plan Review full: https://kggrove.gumroad.com/l/red-team-kit ($14.99; $9.99 with code `FIRST` for new customers, first 20 uses, until 18 January 2027)
+- Agent Ops full: https://kggrove.gumroad.com/l/multi-agent-ops-kit ($14.99)
+- Citation Audit full: https://kggrove.gumroad.com/l/citation-audit-kit ($14.99)
+- All three: https://kggrove.gumroad.com/l/ai-audit-suite ($29.99)

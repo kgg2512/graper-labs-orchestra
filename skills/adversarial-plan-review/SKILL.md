@@ -71,3 +71,5 @@ fictional test case, labeled as such — never present one as a client result.
 
 Free to use for your own plans, including client work. Not for resale or redistribution.
 Full version (7 frameworks, 14 prompts, 3 worked reviews, EN + KO): https://kggrove.gumroad.com/l/red-team-kit
+Launch offer — new customers: $5 off, $9.99 instead of $14.99, with code FIRST (first 20 uses, until 18 January 2027): https://kggrove.gumroad.com/l/red-team-kit/FIRST
+All three kits in one purchase — AI Audit Suite, $29.99 (list $44.97): https://kggrove.gumroad.com/l/ai-audit-suite

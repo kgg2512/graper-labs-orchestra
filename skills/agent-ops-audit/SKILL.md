@@ -56,3 +56,5 @@ re-run.
 Free to use for your own systems, including client work. Not for resale or redistribution.
 Full version (24 tests, role-contract templates, permission matrix, patch list, 3 worked audits,
 EN + KO): https://kggrove.gumroad.com/l/multi-agent-ops-kit
+All three kits in one purchase — AI Audit Suite, $29.99 (list $44.97): https://kggrove.gumroad.com/l/ai-audit-suite
+Also planning something new? The Adversarial Plan Re-Teamer is $9.99 instead of $14.99 for new customers with code FIRST (first 20 uses, until 18 January 2027): https://kggrove.gumroad.com/l/red-team-kit/FIRST
