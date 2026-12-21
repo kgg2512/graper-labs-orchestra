@@ -288,7 +288,7 @@
       if (cap !== null) {
         var capTag = document.createElement('span');
         capTag.className = 'axis-bar-tag';
-        capTag.textContent = dict.capTag(cap);
+        capTag.textContent = ' · ' + dict.capTag(cap);
         name.appendChild(capTag);
       }
       var points = document.createElement('span');
@@ -411,6 +411,16 @@
     els.emptyState.hidden = false;
     els.emptyState.textContent = dict.empty;
     els.verdictCard.classList.remove('kill', 'pivot', 'go');
+    els.scoreNum.textContent = '0';
+    els.verdictBadge.textContent = '—';
+    els.verdictLine.textContent = '';
+    els.decisiveReason.textContent = '';
+    els.meterFill.style.width = '0%';
+    els.axisBars.textContent = '';
+    els.capsList.textContent = '';
+    els.findingsList.textContent = '';
+    els.strengthsList.textContent = '';
+    els.promptBox.textContent = '';
     renderScan(null);
     updateControls(null);
   }
