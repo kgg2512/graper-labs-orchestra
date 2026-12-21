@@ -129,3 +129,24 @@ four ZIPs (sorted by file name).
 - Agent Ops full: https://kggrove.gumroad.com/l/multi-agent-ops-kit ($14.99)
 - Citation Audit full: https://kggrove.gumroad.com/l/citation-audit-kit ($14.99)
 - All three audit kits: https://kggrove.gumroad.com/l/ai-audit-suite ($29.99)
+
+---
+
+# Interactive 100-Point Evaluator (2026-12-21)
+
+A free, standalone browser application added under `docs/evaluator/` and linked from the landing
+page header, hero CTA, and the `#evaluator` section.
+
+- **Live URL:** https://kgg2512.github.io/graper-labs-orchestra/evaluator/
+- **What it does:** paste a business plan, idea summary, or bot/agent workflow spec (or load one of
+  3 fictional samples) → live heuristic scan → 5-axis 100-point rubric (Demand 25 · Unit economics 20
+  · Execution 20 · Risk/Moat/Legal 15 · Validation 20) with sliders and evidence-gate checkboxes →
+  score /100, GO / PIVOT / KILL badge, weakness report, copy-ready deep-dive prompt, `.md` report.
+- **Hard caps:** no paying customer / signed LOI / prepayment → Demand ≤ 55; unit economics not
+  computable from the text → ≤ 35; total below 45 with ≥1 Fatal finding → KILL.
+- **Zero cost / zero backend:** plain HTML + CSS + JavaScript. No API key, no email, no account,
+  no upload, no tracking. English and Korean UI.
+- **Files:** `docs/evaluator/index.html`, `styles.css`, `engine.js`, `app.js`; landing links in
+  `docs/index.html`; engine tests in `tests/evaluator.quickjs.py`.
+- **Not a prompt pack:** the heuristic screen is deterministic software; the full kits remain the
+  deeper, framework-driven review that produces the 7-dimension scored review.

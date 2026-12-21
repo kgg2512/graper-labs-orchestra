@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive 100-Point Go / Pivot / Kill Evaluator — Graper Labs Orchestra</title>
+<meta name="description" content="Free in-browser evaluator for business plans and bot/agent workflow specs: heuristic evidence scan, 5-axis 100-point rubric with hard caps, GO / PIVOT / KILL verdict, weakness report, tailored deep-dive prompt and Markdown report. No API key, no email, nothing uploaded.">
+<meta property="og:title" content="Interactive 100-Point Go / Pivot / Kill Evaluator">
+<meta property="og:description" content="Paste a plan or bot spec. Get a 100-point score, GO / PIVOT / KILL, a weakness report and a Markdown report — all in your browser.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../" data-i18n="brand">Graper Labs Orchestra</a>
+    <nav class="bar-nav">
+      <a class="keep-mobile" href="../" data-i18n="backLink">← Main site</a>
+      <a href="../#lite" data-i18n="navLite">Free Lite</a>
+      <a href="../#kits" data-i18n="navKits">Kits</a>
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language">한국어</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="eyebrow">Interactive tool · runs entirely in your browser</div>
+    <h1>
+      <span data-i18n="h1a">Score any plan out of 100.</span><br>
+      <span class="dim" data-i18n="h1b">Get GO, PIVOT, or KILL — with the reasons.</span>
+    </h1>
+    <p class="lede" data-i18n="lede">Paste a business plan, an idea summary, or a bot / agent workflow spec. The evaluator scans it for evidence numbers, customer definition, revenue model, downside, and kill criteria, scores five weighted axes out of 100 with hard caps, and returns a verdict, a weakness report, a tailored deep-dive prompt, and a Markdown report.</p>
+    <ul class="chips">
+      <li data-i18n="chip1">No API key</li>
+      <li data-i18n="chip2">No email, no account</li>
+      <li data-i18n="chip3">No server — nothing is uploaded</li>
+      <li data-i18n="chip4">Deterministic JS heuristics</li>
+    </ul>
+  </div>
+</section>
+
+<section class="workspace">
+  <div class="wrap grid">
+
+    <!-- INPUT -->
+    <div class="card input-card" id="inputCard">
+      <h2 data-i18n="step1">1 · Paste the plan or workflow spec</h2>
+      <textarea id="inputText" spellcheck="false" autocomplete="off" data-i18n-placeholder="placeholder" placeholder="Paste a business plan, pitch summary, grant application, or bot/agent workflow spec here. Or load one of the fictional samples below."></textarea>
+      <div class="input-meta">
+        <span id="wordCount">0 words · 0 characters</span>
+        <span class="privacy" data-i18n="privacyLine">Your text stays in this tab. Nothing is uploaded, tracked, or saved.</span>
+      </div>
+      <div class="sample-row">
+        <span class="sample-label" data-i18n="sampleLabel">Load a fictional sample:</span>
+        <button class="sample-btn" type="button" data-sample="launch14"><span class="dot dot-red"></span><span data-i18n="sample1">14-day, 6-channel launch</span></button>
+        <button class="sample-btn" type="button" data-sample="rebuild28"><span class="dot dot-green"></span><span data-i18n="sample2">Rebuilt 28-day validation plan</span></button>
+        <button class="sample-btn" type="button" data-sample="botSpec"><span class="dot dot-amber"></span><span data-i18n="sample3">Approval-gated invoice bot</span></button>
+      </div>
+      <div class="actions">
+        <button class="btn btn-primary" id="runBtn" type="button" data-i18n="runBtn">Run evaluation</button>
+        <button class="btn btn-ghost" id="clearBtn" type="button" data-i18n="clearBtn">Clear</button>
+      </div>
+    </div>
+
+    <!-- RESULT -->
+    <div class="card verdict-card" id="verdictCard" aria-live="polite">
+      <h2 data-i18n="step3">3 · Verdict &amp; outputs</h2>
+      <div id="emptyState" class="empty" data-i18n="empty">Paste text or load a sample to see the live verdict.</div>
+      <div id="resultContent" hidden>
+        <div class="verdict-top">
+          <div class="score-box"><span id="scoreNum">0</span><span class="score-den" data-i18n="scoreOutOf">/100</span></div>
+          <div class="verdict-box">
+            <span id="verdictBadge" class="badge">—</span>
+            <span id="verdictLine" class="verdict-note"></span>
+          </div>
+        </div>
+        <p id="decisiveReason" class="decisive"></p>
+        <div class="meter"><div id="meterFill" class="meter-fill"></div></div>
+        <div class="meter-legend" data-i18n="meterLegend">0 · KILL &lt; 45 · PIVOT 45–69 · GO 70+ · 100</div>
+
+        <h3 data-i18n="weighted">Weighted breakdown</h3>
+        <div id="axisBars" class="axis-bars"></div>
+
+        <h3 data-i18n="capsTitle">Hard caps applied</h3>
+        <div id="capsList" class="caps"></div>
+
+        <h3 data-i18n="findingsTitle">Findings &amp; weakness report</h3>
+        <div id="findingsList"></div>
+
+        <h3 data-i18n="strengthsTitle">What holds up</h3>
+        <ul id="strengthsList" class="strengths"></ul>
+
+        <h3 data-i18n="promptTitle">Tailored deep-dive prompt</h3>
+        <div class="prompt-box">
+          <div class="prompt-bar">
+            <span data-i18n="promptNote">Paste this into Claude, ChatGPT, Gemini, or Cursor together with your full document.</span>
+            <button class="btn btn-small" id="copyBtn" type="button" data-i18n="copyBtn">Copy prompt</button>
+          </div>
+          <pre id="promptBox"></pre>
+        </div>
+
+        <div class="output-actions">
+          <button class="btn btn-primary" id="downloadBtn" type="button" data-i18n="downloadBtn">Download .md report</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCAN -->
+    <div class="card scan-card" id="scanCard">
+      <h3 data-i18n="scanTitle">Live heuristic scan</h3>
+      <p class="hint" data-i18n="scanSub">Signals found in the text right now. These drive the automatic scores.</p>
+      <div id="scanGrid" class="scan-grid"></div>
+    </div>
+
+    <!-- RUBRIC -->
+    <div class="card rubric-card" id="rubricCard">
+      <h2 data-i18n="step2">2 · Adjust the 5-axis rubric</h2>
+      <p class="hint" data-i18n="rubricSub">Auto scores come from the scan. Drag a slider to override any axis; the total and verdict update live.</p>
+      <div id="axisList"></div>
+      <div class="checks">
+        <h4 data-i18n="checksTitle">Evidence gates (auto-detected — override if wrong)</h4>
+        <label><input type="checkbox" id="chkPaying"> <span data-i18n="check1">A paying customer, signed LOI, prepayment, or pre-order exists</span></label>
+        <label><input type="checkbox" id="chkEcon"> <span data-i18n="check2">Unit economics can be computed from the numbers given</span></label>
+        <label><input type="checkbox" id="chkStop"> <span data-i18n="check3">Numeric stop / kill thresholds are stated</span></label>
+      </div>
+      <button class="btn btn-small" id="resetBtn" type="button" data-i18n="resetAdjust">Reset adjustments</button>
+    </div>
+
+    <!-- METHOD -->
+    <div class="card method-card">
+      <h3 data-i18n="methodTitle">How this scores</h3>
+      <p data-i18n="methodBody">Five weighted axes total 100 points: Demand 25, Unit economics 20, Execution 20, Risk/moat/legal 15, Validation 20. The heuristic scanner reads the text only — it never calls a server or a model. Hard caps follow the Adversarial Plan Re-Teamer rubric: no paying customer / LOI / prepayment → Demand ≤ 55; unit economics not computable → ≤ 35; total below 45 with at least one Fatal finding → KILL. This is a screening tool, not legal, tax, or investment advice. The full kit adds the frameworks, situation prompts, and worked reviews.</p>
+    </div>
+
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p data-i18n="disclaimer">Runs 100% in your browser. No text leaves this page. Heuristic screening only — not legal, tax, or investment advice.</p>
+    <div class="footer-links">
+      <a href="../#lite" data-i18n="linkLite">Free Lite kits →</a>
+      <a href="https://kggrove.gumroad.com/l/red-team-kit" data-i18n="linkFull">Full kit on Gumroad →</a>
+      <a href="https://github.com/kgg2512/graper-labs-orchestra" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</footer>
+
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

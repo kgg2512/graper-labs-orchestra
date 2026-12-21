@@ -4,7 +4,8 @@ Audit kits that give a verdict, not praise.
 
 AI says the plan is promising, the agents report "done", and the reference list looks real. This
 repository holds the **free Lite versions** of three audit kits that audit each of those, the
-**Zero-Cost Bot Builder Kit** (new in v1.2) for approval-gated automation bots, the **case study**
+**Zero-Cost Bot Builder Kit** (new in v1.2) for approval-gated automation bots, a live
+**Interactive 100-Point Go / Pivot / Kill Evaluator** that runs entirely in the browser, the **case study**
 of the first kit running on the author's own marketing plan, and the **landing page**.
 
 **Start free** → [Plan Review Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/red-team-kit-lite-v1.1.zip) · [Agent Ops Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/multi-agent-ops-kit-lite-v1.1.zip) · [Citation Audit Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/citation-audit-kit-lite-v1.1.zip) · [Bot Builder Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/bot-builder-lite-v1.0.0.zip)
@@ -20,6 +21,29 @@ of the first kit running on the author's own marketing plan, and the **landing p
 
 Every kit scores 100 points with hard caps, so one fatal flaw cannot be averaged away by nine
 strengths, and ends with exactly one verdict.
+
+## Interactive 100-Point Evaluator — live browser software (free, no install)
+
+**Try it live:** https://kgg2512.github.io/graper-labs-orchestra/evaluator/
+
+A standalone, client-side web application (plain HTML + CSS + JavaScript, zero backend, zero API key,
+nothing uploaded). Paste a business plan, an idea summary, or a bot/agent workflow spec — or load one
+of three fictional samples — and the evaluator returns, instantly in the browser:
+
+1. **Live heuristic scan** — evidence numbers, money figures, timelines, customer definition, pain,
+   demand evidence, revenue/cost terms, unit-economics breakdown, conversion, risk, legal/privacy,
+   competition, metrics, stop rule, tests, cited sources, hype language.
+2. **5-axis 100-point rubric with hard caps** — Demand 25, Unit economics 20, Execution 20,
+   Moat/Risk/Legal 15, Validation 20. Auto scores load into sliders you can override; evidence gates
+   apply the caps (no paying customer / LOI / prepayment → Demand ≤ 55; unit economics not computable
+   → ≤ 35) and the verdict rule (total below 45 with ≥1 Fatal finding → KILL).
+3. **Verdict and portable outputs** — score out of 100, **GO / PIVOT / KILL** badge, weighted
+   breakdown, weakness report with a fix and the cheapest test per finding, a tailored copy-ready
+   deep-dive prompt, and a `.md` report download.
+
+English and Korean UI. Source: `docs/evaluator/` (`index.html`, `styles.css`, `engine.js`, `app.js`).
+The engine is deterministic JavaScript and is covered by offline tests in `tests/evaluator.quickjs.py`
+(run with `python3 tests/evaluator.quickjs.py`; needs the `quickjs` Python package).
 
 ## Free Lite — no email, no account
 
@@ -111,6 +135,8 @@ LICENSE.md                    terms for the free files
 lite/                         the Lite ZIPs — v1.1 for the three audit kits, v1.0.0 for Bot Builder
 skills/                       SKILL.md per kit (4), for `npx skills add`
 docs/                         landing page served by GitHub Pages
+docs/evaluator/               Interactive 100-Point Evaluator (HTML/CSS/JS, runs in the browser)
+tests/                        offline tests for the evaluator engine
 ```
 
 ## Deploy (maintainer)
