@@ -119,6 +119,8 @@ writes a single-file offline HTML status dashboard.
 Requirements: Python 3 (standard library only; demo and tests run offline). No account, no login,
 no hosted service, no API key for the demo or tests. Routing calls no model.
 
+Not sure which kit fits? Run the free [Interactive 100-Point Evaluator](https://kgg2512.github.io/graper-labs-orchestra/evaluator/) in your browser.
+
 ## The case: our own plan scored 35/100 and got KILL
 
 Before marketing any of this, the plan kit was run on the author's own 14-day marketing plan. It
