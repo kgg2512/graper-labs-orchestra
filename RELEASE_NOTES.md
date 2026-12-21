@@ -150,3 +150,50 @@ page header, hero CTA, and the `#evaluator` section.
   `docs/index.html`; engine tests in `tests/evaluator.quickjs.py`.
 - **Not a prompt pack:** the heuristic screen is deterministic software; the full kits remain the
   deeper, framework-driven review that produces the 7-dimension scored review.
+
+---
+
+# Release notes — v1.3.0 (2026-12-21)
+
+Kit 05 joins the repository: the **Approval-Gated Agent Router Kit** — deterministic routing of
+messages shared by several agents and a human into `read_only` or `requires_approval` tickets,
+with a crash-safe worker that runs approved tickets once and waits for the owner on everything else.
+
+## What's new
+
+- **Agent Router Lite (free) — `agent-router-kit-lite-v1.0.0.zip`** (5 files, 14,400 B): `README.md`,
+  `skills/agent-router-lite/SKILL.md`, `templates/router_policy_template.json`,
+  `templates/ticket_schema.json`, `demo/route_demo.py`. One-page skill, a valid working policy, the
+  ticket JSON Schema, and an offline classification demo.
+- **Skill** — `skills/agent-router-lite/SKILL.md`, installed with `npx skills add kgg2512/graper-labs-orchestra`.
+- **Full Kit — $14.99 on Gumroad** → https://kggrove.gumroad.com/l/agent-router-kit — 35 files:
+  Python package `agent_router` (9 modules + 2 adapters), crash-safe single-lock worker (heartbeat,
+  stop file, execution receipts, outbox receipts), transports `local_queue` / `discord_rest` /
+  `webhook`, executors `mock` / `subprocess` / `codex_claude_cli`, single-file offline HTML status
+  dashboard, Windows/macOS/Linux scheduler templates, local demo, 225 offline tests, T04/T08/T13
+  evidence document.
+- **README and landing page** now include Kit 05.
+
+## Assets
+
+| Asset | Size | SHA-256 | Contents |
+|---|---:|---|---|
+| `agent-router-kit-lite-v1.0.0.zip` | 14,400 B | `7669d04c0576d72c1538b3a0966c66c9ae5a7603a0d9753024085cdac7028a3d` | `README.md`, `skills/agent-router-lite/SKILL.md`, `templates/router_policy_template.json`, `templates/ticket_schema.json`, `demo/route_demo.py` |
+| `bot-builder-lite-v1.0.0.zip` | 11,568 B | `20f47451506212423e462fac5abc32dc732863d5e9da7e746144da3421ec72a5` | unchanged — `README.md`, `SKILL.md`, `templates/SPEC_TEMPLATE.md`, `templates/BUILD_CHECKLIST.md` |
+| `citation-audit-kit-lite-v1.1.zip` | 7,176 B | `1e8f817212f361e11dfa4bd7d472210af196f6908b0058e43e0c4ab7c2d6957f` | unchanged — `LITE_PROMPT.md`, `lite-rubric.md`, `SAMPLE_AUDIT.md` |
+| `multi-agent-ops-kit-lite-v1.1.zip` | 7,139 B | `0e979a107252c083d6f83423d8af8cd78152aa495c9a67fbedd8fb7abf1c6ecc` | unchanged — `LITE_PROMPT.md`, `lite-rubric.md`, `SAMPLE_AUDIT.md` |
+| `red-team-kit-lite-v1.1.zip` | 8,618 B | `38dbdc9bc15a3c5874e19d6730b1b645426972e0b3d6b08224950be62803a6ea` | unchanged — `LITE_PROMPT.md`, `lite-rubric.md`, `SAMPLE_REVIEW.md` |
+| `SHA256SUMS.txt` | — | — | SHA-256 of all five ZIPs |
+
+All four earlier Lite ZIPs are re-attached to v1.3.0 unchanged, so every
+`releases/latest/download/` link for Kits 01–04 keeps resolving. `SHA256SUMS.txt` now covers all
+five ZIPs (sorted by file name).
+
+## Upgrade paths
+
+- Agent Router full: https://kggrove.gumroad.com/l/agent-router-kit ($14.99)
+- Bot Builder full: https://kggrove.gumroad.com/l/bot-builder-kit ($14.99)
+- Plan Review full: https://kggrove.gumroad.com/l/red-team-kit ($14.99; $9.99 with code `FIRST` for new customers, first 20 uses, until 18 January 2027)
+- Agent Ops full: https://kggrove.gumroad.com/l/multi-agent-ops-kit ($14.99)
+- Citation Audit full: https://kggrove.gumroad.com/l/citation-audit-kit ($14.99)
+- All three audit kits: https://kggrove.gumroad.com/l/ai-audit-suite ($29.99)
