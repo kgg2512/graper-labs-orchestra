@@ -6,14 +6,15 @@ AI says the plan is promising, the agents report "done", and the reference list 
 repository holds the **free Lite versions** of three audit kits that audit each of those, the
 **Zero-Cost Bot Builder Kit** (new in v1.2) for approval-gated automation bots, the
 **Approval-Gated Agent Router Kit** (new in v1.3) that routes shared agent messages in code and
-waits for the owner before anything runs, a live
+waits for the owner before anything runs, the **Multi-Bot Health & Dead-Queue Recovery Kit** (new
+in v1.4) that turns one JSON snapshot of a bot stack into a deterministic health verdict, a live
 **Interactive 100-Point Go / Pivot / Kill Evaluator** that runs entirely in the browser, the **case study**
 of the first kit running on the author's own marketing plan, and the **landing page**.
 
-**Start free** → [Plan Review Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/red-team-kit-lite-v1.1.zip) · [Agent Ops Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/multi-agent-ops-kit-lite-v1.1.zip) · [Citation Audit Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/citation-audit-kit-lite-v1.1.zip) · [Bot Builder Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/bot-builder-lite-v1.0.0.zip) · [Agent Router Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/agent-router-kit-lite-v1.0.0.zip)
+**Start free** → [Plan Review Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/red-team-kit-lite-v1.1.zip) · [Agent Ops Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/multi-agent-ops-kit-lite-v1.1.zip) · [Citation Audit Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/citation-audit-kit-lite-v1.1.zip) · [Bot Builder Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/bot-builder-lite-v1.0.0.zip) · [Agent Router Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/agent-router-kit-lite-v1.0.0.zip) · [Stack Health Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/bot-health-kit-lite-v1.0.0.zip)
 — no email, no account.
 
-**Upgrade** → [Full kits, $14.99 each](https://kggrove.gumroad.com) · [AI Audit Suite, $29.99](https://kggrove.gumroad.com/l/ai-audit-suite) (all three, list $44.97)
+**Upgrade** → [Full kits, $14.99 each](https://kggrove.gumroad.com) · [AI Audit Suite, $29.99](https://kggrove.gumroad.com/l/ai-audit-suite) (all three, list $44.97) · [Production Agent Ops Bundle, $19.99](https://kggrove.gumroad.com/l/production-agent-ops-bundle) (Kit 05 + Kit 06, list $29.98)
 **Launch offer (new customers)** → $5 off the Adversarial Plan Re-Teamer: **$9.99 with code `FIRST`** — first 20 uses, until 18 January 2027 · [apply it](https://kggrove.gumroad.com/l/red-team-kit/FIRST)
 
 - **Plan Review** — GO / PIVOT / KILL
@@ -21,6 +22,7 @@ of the first kit running on the author's own marketing plan, and the **landing p
 - **Citation Audit** — CLEARED / CONDITIONAL / HOLD
 - **Bot Builder** — APPROVE / REVISE / BLOCK
 - **Agent Router** — READ_ONLY / REQUIRES_APPROVAL (one boolean gate: `approved: true`)
+- **Stack Health** — OK / WARN / CRITICAL (exit 0 / 1 / 2 / 3)
 
 Every kit scores 100 points with hard caps, so one fatal flaw cannot be averaged away by nine
 strengths, and ends with exactly one verdict.
@@ -54,9 +56,13 @@ Each audit Lite ZIP holds three files: a 10-minute triage prompt, a one-page rub
 Bot Builder Lite holds four: the one-page skill, two templates, and a README. Agent Router Lite
 holds five: the one-page skill, a policy template, a ticket schema, an offline demo, and a README.
 
+Stack Health Lite holds ten: the `healthcheck.py` CLI, the one-page skill, a snapshot schema, four
+fixtures, a sample report, an offline test suite, and a README.
+
 Lite v1.1 (2026-12-19) keeps the same three files and adds the upgrade path inside each one: what
-the Full Kit adds, the launch offer, and the suite link. Bot Builder Lite v1.0.0 and Agent Router
-Lite v1.0.0 are each kit's first release. Lite v1.0 stays archived at the v1.0.0 release.
+the Full Kit adds, the launch offer, and the suite link. Bot Builder Lite v1.0.0, Agent Router
+Lite v1.0.0 and Stack Health Lite v1.0.0 are each kit's first release. Lite v1.0 stays archived at
+the v1.0.0 release.
 
 | Kit | Download | Files |
 |---|---|---|
@@ -65,10 +71,11 @@ Lite v1.0.0 are each kit's first release. Lite v1.0 stays archived at the v1.0.0
 | Citation Audit Lite | [citation-audit-kit-lite-v1.1.zip](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/citation-audit-kit-lite-v1.1.zip) | `LITE_PROMPT.md` · `lite-rubric.md` · `SAMPLE_AUDIT.md` |
 | Bot Builder Lite | [bot-builder-lite-v1.0.0.zip](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/bot-builder-lite-v1.0.0.zip) | `SKILL.md` · `templates/SPEC_TEMPLATE.md` · `templates/BUILD_CHECKLIST.md` · `README.md` |
 | Agent Router Lite | [agent-router-kit-lite-v1.0.0.zip](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/agent-router-kit-lite-v1.0.0.zip) | `skills/agent-router-lite/SKILL.md` · `templates/router_policy_template.json` · `templates/ticket_schema.json` · `demo/route_demo.py` · `README.md` |
+| Stack Health Lite | [bot-health-kit-lite-v1.0.0.zip](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/bot-health-kit-lite-v1.0.0.zip) | `healthcheck.py` · `skills/stack-health-lite/SKILL.md` · `templates/snapshot_schema.json` · `fixtures/` (4) · `sample-report.json` · `test_healthcheck.py` · `README.md` |
 
-Unzip, open `LITE_PROMPT.md` (or `SKILL.md` for Bot Builder, `README.md` for Agent Router), paste it
-into Claude, ChatGPT, Gemini, Cursor or Perplexity, then paste your document or one-line idea
-underneath. Ten minutes, one verdict.
+Unzip, open `LITE_PROMPT.md` (or `SKILL.md` for Bot Builder, `README.md` for Agent Router and
+Stack Health), paste it into Claude, ChatGPT, Gemini, Cursor or Perplexity, then paste your
+document or one-line idea underneath. Ten minutes, one verdict.
 
 ### Install as an agent skill
 
@@ -76,8 +83,9 @@ underneath. Ten minutes, one verdict.
 npx skills add kgg2512/graper-labs-orchestra
 ```
 
-The five skills live in `skills/` (`adversarial-plan-review`, `agent-ops-audit`, `citation-audit`,
-`bot-builder`, `agent-router-lite`) and work with any agent that reads a `SKILL.md`.
+The six skills live in `skills/` (`adversarial-plan-review`, `agent-ops-audit`, `citation-audit`,
+`bot-builder`, `agent-router-lite`, `stack-health-lite`) and work with any agent that reads a
+`SKILL.md`.
 
 ## Zero-Cost Bot Builder Kit — approval-gated bots for $0 (new in v1.2)
 
@@ -119,6 +127,30 @@ writes a single-file offline HTML status dashboard.
 Requirements: Python 3 (standard library only; demo and tests run offline). No account, no login,
 no hosted service, no API key for the demo or tests. Routing calls no model.
 
+## Multi-Bot Health & Dead-Queue Recovery Kit — catch the silent failure (new in v1.4)
+
+When the bots say "online" and the queue has not moved in hours, where do you look? This kit turns
+one JSON snapshot of a bot stack into a deterministic health verdict: findings with evidence, one
+status, an exit code, and an ordered remediation checklist. The health check calls no model, opens
+no network, and changes nothing.
+
+It checks the five ways a multi-bot queue dies silently:
+
+1. **Silent channel permission failure** — auth passes, but a required channel answers HTTP 403 / 50001 Missing Access (`SILENT_PERMISSION_FAILURE`, `PERM-1`).
+2. **Global quota / cost breaker freeze** — a breaker trips with `scope: "global"` and holds the whole queue (`GLOBAL_QUOTA_BREAKER`, `QUOTA-1`).
+3. **Fake-alive heartbeat** — a status ping keeps writing a fresh heartbeat while no model call ran for 30+ minutes (`FAKE_ALIVE_HEARTBEAT`, `HB-2`).
+4. **Unbounded backlog / pending-review freeze** — items pile up, or one item parked in review blocks everything behind it (`BACKLOG_STALE`, `REVIEW_FREEZE`, `BACKLOG_OVER_LIMIT`, `BACKLOG-1`, `REVIEW-1`).
+5. **Live-vs-release drift** — runtime files on the live machine no longer match the release manifest (`LIVE_PR_DRIFT`, `DEPLOY-1`).
+
+| | Stack Health Lite — free | Full Kit — $14.99 |
+|---|---|---|
+| Download | [bot-health-kit-lite-v1.0.0.zip](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/bot-health-kit-lite-v1.0.0.zip) (10 files) | [Gumroad](https://kggrove.gumroad.com/l/bot-health-kit) (40 files) |
+| Skill | `skills/stack-health-lite/SKILL.md`, `healthcheck.py` CLI, snapshot schema, 4 fixtures, sample report, 104 offline tests, README | `bothealth` package, 5 runbooks, read-only Discord REST and file-hash collectors, approval-gated recovery runner, offline HTML report, 3 scheduler templates, 2 worked replays, 325 offline tests |
+
+Requirements: Python 3 (standard library only; runs offline). Exit codes: `0` OK · `1` WARN ·
+`2` CRITICAL · `3` INVALID. Pair it with the Agent Router Kit as the
+[Production Agent Ops Bundle (#05 + #06), $19.99](https://kggrove.gumroad.com/l/production-agent-ops-bundle).
+
 Not sure which kit fits? Run the free [Interactive 100-Point Evaluator](https://kgg2512.github.io/graper-labs-orchestra/evaluator/) in your browser.
 
 ## The case: our own plan scored 35/100 and got KILL
@@ -140,7 +172,9 @@ Read the full write-up — score table, findings, dated sources, and what it doe
 | [Citation Audit Kit](https://kggrove.gumroad.com/l/citation-audit-kit) | 12 fabrication types, 12 source protocols, evidence log, corrected references, 3 worked audits, EN + KO, 10 files | $14.99 |
 | [Zero-Cost Bot Builder Kit](https://kggrove.gumroad.com/l/bot-builder-kit) | 36 files: full skill, 8 templates, scaffold + 12 tests, 3 runnable example bots (URL health, price watch, RSS watch), 5 trigger templates, 6 references, EN | $14.99 |
 | [Approval-Gated Agent Router Kit](https://kggrove.gumroad.com/l/agent-router-kit) | 35 files: deterministic policy router, approval-gated ticket state machine, crash-safe worker with execution and outbox receipts, 3 transports, 3 executors, offline HTML dashboard, 3 scheduler templates, 225 offline tests, T04/T08/T13 evidence, EN | $14.99 |
+| [Multi-Bot Health & Dead-Queue Recovery Kit](https://kggrove.gumroad.com/l/bot-health-kit) | 40 files: `bothealth` package, 5 runbooks, read-only Discord and file-hash collectors, approval-gated recovery runner, offline HTML report, 3 scheduler templates, 2 worked replays, 325 offline tests, EN | $14.99 |
 | [AI Audit Suite](https://kggrove.gumroad.com/l/ai-audit-suite) | The three audit kits (01–03), 30 files, one purchase | $29.99 (33% off) |
+| [Production Agent Ops Bundle](https://kggrove.gumroad.com/l/production-agent-ops-bundle) | Kit 05 + Kit 06 Full Kits together: the Approval-Gated Agent Router Kit + the Multi-Bot Health & Dead-Queue Recovery Kit, 75 files, one purchase | $19.99 (33% off) |
 
 Every purchase: 14-day refund, no questions. No login, no subscription, no upsell inside the paid kit files.
 
@@ -151,6 +185,7 @@ Every purchase: 14-day refund, no questions. No login, no subscription, no upsel
 - Not a plagiarism checker.
 - Not a no-code hosted bot builder — the Bot Builder kit is files, specs, tests, and triggers you own.
 - Not a hosted no-code workflow builder — the Agent Router kit is files, a policy, tickets, and a worker you own.
+- Not a hosted monitoring service or auto-remediation — the health kit is a CLI, a JSON snapshot, and an ordered checklist you approve and run yourself.
 - Not legal, tax, or investment advice.
 
 Worked examples inside the kits are **fictional test cases**, labeled as such. They are not clients,
@@ -163,8 +198,8 @@ README.md                     this file
 CASE_STUDY_35_KILL.md         the 35/100 case, public version
 RELEASE_NOTES.md              what is in each release
 LICENSE.md                    terms for the free files
-lite/                         the Lite ZIPs — v1.1 for the three audit kits, v1.0.0 for Bot Builder and Agent Router
-skills/                       SKILL.md per kit (5), for `npx skills add`
+lite/                         the Lite ZIPs — v1.1 for the three audit kits, v1.0.0 for Bot Builder, Agent Router and Stack Health
+skills/                       SKILL.md per kit (6), for `npx skills add`
 docs/                         landing page served by GitHub Pages
 docs/evaluator/               Interactive 100-Point Evaluator (HTML/CSS/JS, runs in the browser)
 tests/                        offline tests for the evaluator engine

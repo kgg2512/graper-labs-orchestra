@@ -197,3 +197,42 @@ five ZIPs (sorted by file name).
 - Agent Ops full: https://kggrove.gumroad.com/l/multi-agent-ops-kit ($14.99)
 - Citation Audit full: https://kggrove.gumroad.com/l/citation-audit-kit ($14.99)
 - All three audit kits: https://kggrove.gumroad.com/l/ai-audit-suite ($29.99)
+
+---
+
+# Release notes — v1.4.0 (2026-12-24)
+
+Kit 06 joins the repository: the **Multi-Bot Health & Dead-Queue Recovery Kit** — one JSON snapshot of a bot stack becomes a deterministic health verdict: findings with evidence, one status, an exit code, and an ordered remediation checklist. The health check calls no model, opens no network, and changes nothing.
+
+## What's new
+
+- **Stack Health Lite (free) — `bot-health-kit-lite-v1.0.0.zip`** (10 files, 32,101 B): `README.md`, `healthcheck.py`, `skills/stack-health-lite/SKILL.md`, `templates/snapshot_schema.json`, `fixtures/` (healthy · degraded · incident · invalid), `sample-report.json`, `test_healthcheck.py` (104 offline tests). Exit codes `0` OK · `1` WARN · `2` CRITICAL · `3` INVALID.
+- **Skill** — `skills/stack-health-lite/SKILL.md`, installed with `npx skills add kgg2512/graper-labs-orchestra`.
+- **Full Kit — $14.99 on Gumroad** → https://kggrove.gumroad.com/l/bot-health-kit — 40 files: Python package `bothealth` (11 modules), 5 runbooks (silent permission · quota breaker · fake heartbeat · backlog/review · deploy drift), read-only Discord REST and file-hash collectors, approval-gated recovery runner, single-file offline HTML report, Windows/macOS/Linux scheduler templates, 2 worked replays, 325 offline tests, `ARCHITECTURE.md`, `EVIDENCE.md`.
+- **Production Agent Ops Bundle (#05 + #06) — $19.99** → https://kggrove.gumroad.com/l/production-agent-ops-bundle — the Approval-Gated Agent Router Kit + the Multi-Bot Health & Dead-Queue Recovery Kit, 75 files, separately $29.98.
+- **README and landing page** now include Kit 06.
+
+## Assets
+
+| Asset | Size | SHA-256 | Contents |
+|---|---:|---|---|
+| `bot-health-kit-lite-v1.0.0.zip` | 32,101 B | `8a6f9eea5cdc4243c51511fe90eaeeeec3c23200871ba9c2369da113dc286010` | `README.md`, `healthcheck.py`, `skills/stack-health-lite/SKILL.md`, `templates/snapshot_schema.json`, `fixtures/` (4), `sample-report.json`, `test_healthcheck.py` |
+| `agent-router-kit-lite-v1.0.0.zip` | 14,400 B | `7669d04c0576d72c1538b3a0966c66c9ae5a7603a0d9753024085cdac7028a3d` | unchanged — `README.md`, `skills/agent-router-lite/SKILL.md`, `templates/router_policy_template.json`, `templates/ticket_schema.json`, `demo/route_demo.py` |
+| `bot-builder-lite-v1.0.0.zip` | 11,568 B | `20f47451506212423e462fac5abc32dc732863d5e9da7e746144da3421ec72a5` | unchanged — `README.md`, `SKILL.md`, `templates/SPEC_TEMPLATE.md`, `templates/BUILD_CHECKLIST.md` |
+| `citation-audit-kit-lite-v1.1.zip` | 7,176 B | `1e8f817212f361e11dfa4bd7d472210af196f6908b0058e43e0c4ab7c2d6957f` | unchanged — `LITE_PROMPT.md`, `lite-rubric.md`, `SAMPLE_AUDIT.md` |
+| `multi-agent-ops-kit-lite-v1.1.zip` | 7,139 B | `0e979a107252c083d6f83423d8af8cd78152aa495c9a67fbedd8fb7abf1c6ecc` | unchanged — `LITE_PROMPT.md`, `lite-rubric.md`, `SAMPLE_AUDIT.md` |
+| `red-team-kit-lite-v1.1.zip` | 8,618 B | `38dbdc9bc15a3c5874e19d6730b1b645426972e0b3d6b08224950be62803a6ea` | unchanged — `LITE_PROMPT.md`, `lite-rubric.md`, `SAMPLE_REVIEW.md` |
+| `SHA256SUMS.txt` | — | — | SHA-256 of all six ZIPs |
+
+All five earlier Lite ZIPs are re-attached to v1.4.0 unchanged, so every `releases/latest/download/` link for Kits 01–05 keeps resolving. `SHA256SUMS.txt` now covers all six ZIPs (sorted by file name).
+
+## Upgrade paths
+
+- Multi-Bot Health & Dead-Queue Recovery Kit full: https://kggrove.gumroad.com/l/bot-health-kit ($14.99)
+- Production Agent Ops Bundle (#05 + #06): https://kggrove.gumroad.com/l/production-agent-ops-bundle ($19.99; separately $29.98)
+- Agent Router full: https://kggrove.gumroad.com/l/agent-router-kit ($14.99)
+- Bot Builder full: https://kggrove.gumroad.com/l/bot-builder-kit ($14.99)
+- Plan Review full: https://kggrove.gumroad.com/l/red-team-kit ($14.99; $9.99 with code `FIRST` for new customers, first 20 uses, until 18 January 2027)
+- Agent Ops full: https://kggrove.gumroad.com/l/multi-agent-ops-kit ($14.99)
+- Citation Audit full: https://kggrove.gumroad.com/l/citation-audit-kit ($14.99)
+- All three audit kits: https://kggrove.gumroad.com/l/ai-audit-suite ($29.99)
