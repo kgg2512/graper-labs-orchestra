@@ -85,3 +85,5 @@ Full Kit adds read-only collectors (Discord REST via `urllib`, local file hashin
 an approval-gated recovery runner, five runbooks, an offline HTML health report,
 scheduler templates, and 325 offline tests:
 <https://kggrove.gumroad.com/l/bot-health-kit>
+
+**Control plane →** Approval-Gated Agent Router Kit: <https://kggrove.gumroad.com/l/agent-router-kit> · **Both together →** Production Agent Ops Bundle, $19.99: <https://kggrove.gumroad.com/l/production-agent-ops-bundle>
