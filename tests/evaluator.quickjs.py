@@ -91,22 +91,34 @@ check("launch14_en demand capped 30", data["launch14_en"]["final"]["demand"] == 
 check("launch14_en econ capped 35", data["launch14_en"]["final"]["economics"] == 35)
 
 check("launch14_ko verdict", data["launch14_ko"]["verdict"] == "KILL", data["launch14_ko"]["verdict"])
-check("launch14_ko total", data["launch14_ko"]["total"] == 26, data["launch14_ko"]["total"])
+check("launch14_ko total", data["launch14_ko"]["total"] == 25, data["launch14_ko"]["total"])
 check("launch14_ko caps", data["launch14_ko"]["caps"] == 2, data["launch14_ko"]["caps"])
 check("launch14_ko mismatch", "exec.mismatch" in data["launch14_ko"]["ids"], data["launch14_ko"]["ids"])
+check("launch14 en == ko total", data["launch14_en"]["total"] == data["launch14_ko"]["total"],
+      (data["launch14_en"]["total"], data["launch14_ko"]["total"]))
+check("launch14 en == ko final", data["launch14_en"]["final"] == data["launch14_ko"]["final"],
+      (data["launch14_en"]["final"], data["launch14_ko"]["final"]))
 
 check("rebuild28_en GO", data["rebuild28_en"]["verdict"] == "GO" and data["rebuild28_en"]["total"] == 83,
       (data["rebuild28_en"]["verdict"], data["rebuild28_en"]["total"]))
 check("rebuild28_en no findings", data["rebuild28_en"]["findings"] == 0, data["rebuild28_en"]["ids"])
-check("rebuild28_ko GO", data["rebuild28_ko"]["verdict"] == "GO" and data["rebuild28_ko"]["total"] == 84,
+check("rebuild28_ko GO", data["rebuild28_ko"]["verdict"] == "GO" and data["rebuild28_ko"]["total"] == 83,
       (data["rebuild28_ko"]["verdict"], data["rebuild28_ko"]["total"]))
 check("rebuild28_ko no findings", data["rebuild28_ko"]["findings"] == 0, data["rebuild28_ko"]["ids"])
+check("rebuild28 en == ko total", data["rebuild28_en"]["total"] == data["rebuild28_ko"]["total"],
+      (data["rebuild28_en"]["total"], data["rebuild28_ko"]["total"]))
+check("rebuild28 en == ko final", data["rebuild28_en"]["final"] == data["rebuild28_ko"]["final"],
+      (data["rebuild28_en"]["final"], data["rebuild28_ko"]["final"]))
 
 check("botSpec_en PIVOT", data["botSpec_en"]["verdict"] == "PIVOT" and data["botSpec_en"]["total"] == 58,
       (data["botSpec_en"]["verdict"], data["botSpec_en"]["total"]))
 check("botSpec_en econ cap", "econ.notComputable" in data["botSpec_en"]["ids"], data["botSpec_en"]["ids"])
-check("botSpec_ko PIVOT", data["botSpec_ko"]["verdict"] == "PIVOT" and data["botSpec_ko"]["total"] == 63,
+check("botSpec_ko PIVOT", data["botSpec_ko"]["verdict"] == "PIVOT" and data["botSpec_ko"]["total"] == 58,
       (data["botSpec_ko"]["verdict"], data["botSpec_ko"]["total"]))
+check("botSpec en == ko total", data["botSpec_en"]["total"] == data["botSpec_ko"]["total"],
+      (data["botSpec_en"]["total"], data["botSpec_ko"]["total"]))
+check("botSpec en == ko final", data["botSpec_en"]["final"] == data["botSpec_ko"]["final"],
+      (data["botSpec_en"]["final"], data["botSpec_ko"]["final"]))
 
 check("empty input KILL", data["empty"]["verdict"] == "KILL", data["empty"])
 check("slider override respects cap", data["demandOverride"]["effective"] == 80 and data["demandOverride"]["final"] == 55,
