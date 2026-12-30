@@ -8,7 +8,7 @@
 <meta property="og:title" content="Interactive 100-Point Go / Pivot / Kill Evaluator">
 <meta property="og:description" content="Paste a plan or bot spec. Get a 100-point score, GO / PIVOT / KILL, a weakness report and a Markdown report — all in your browser.">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="styles.css?v=20261221">
+<link rel="stylesheet" href="styles.css?v=20261230b">
 </head>
 <body>
 
@@ -105,6 +105,19 @@
         <div class="output-actions">
           <button class="btn btn-primary" id="downloadBtn" type="button" data-i18n="downloadBtn">Download .md report</button>
         </div>
+
+        <div class="result-cta" id="resultCta">
+          <p class="result-cta-title" data-i18n="ctaTitle">Want the full rubric behind this score?</p>
+          <div class="result-cta-row">
+            <a class="result-cta-btn" href="https://kggrove.gumroad.com/l/red-team-kit" target="_blank" rel="noopener" data-i18n="ctaKit">Plan Review Full Kit — $14.99 →</a>
+            <a class="result-cta-alt" href="https://kggrove.gumroad.com/l/ai-audit-suite" target="_blank" rel="noopener" data-i18n="ctaSuite">AI Audit Suite (all 3 kits) — $29.99 →</a>
+          </div>
+          <p class="result-cta-sub">
+            <a href="https://kggrove.gumroad.com/l/red-team-kit/FIRST" target="_blank" rel="noopener" data-i18n="ctaFirst">$9.99 with code FIRST (first 20 uses)</a>
+            <span aria-hidden="true">·</span>
+            <a href="../#kits" data-i18n="ctaAll">See all six kits →</a>
+          </p>
+        </div>
       </div>
     </div>
 
@@ -147,12 +160,14 @@
       <a href="https://kggrove.gumroad.com/l/red-team-kit" data-i18n="linkFull">Plan Review full kit on Gumroad →</a>
       <a href="https://kggrove.gumroad.com" data-i18n="linkStore">All six kits &amp; bundles on Gumroad →</a>
       <a href="../#kits" data-i18n="linkKits">Compare the six kits →</a>
+      <a href="https://graperlabsorchestra.itch.io" target="_blank" rel="noopener" data-i18n="linkItch">itch.io — free tools ↗</a>
+      <a href="https://www.patreon.com/graperlabsorchestra" target="_blank" rel="noopener" data-i18n="linkPatreon">Patreon — free field notes ↗</a>
       <a href="https://github.com/kgg2512/graper-labs-orchestra" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </div>
 </footer>
 
-<script src="engine.js?v=20261230"></script>
+<script src="engine.js?v=20261230b"></script>
 <script src="app.js?v=20261221"></script>
 </body>
 </html>
