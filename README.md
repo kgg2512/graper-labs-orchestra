@@ -22,6 +22,8 @@ the **case study** of Kit 01 scoring the author's own marketing plan 35/100 KILL
 **Start free** → [Plan Review Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/red-team-kit-lite-v1.1.zip) · [Agent Ops Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/multi-agent-ops-kit-lite-v1.1.zip) · [Citation Audit Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/citation-audit-kit-lite-v1.1.zip) · [Bot Builder Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/bot-builder-lite-v1.0.0.zip) · [Agent Router Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/agent-router-kit-lite-v1.0.0.zip) · [Stack Health Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/bot-health-kit-lite-v1.0.0.zip)
 — no email, no account.
 
+Also free: [itch.io — free tools](https://graperlabsorchestra.itch.io) · [Patreon — free field notes](https://www.patreon.com/graperlabsorchestra)
+
 **Upgrade** → [Full kits, $14.99 each](https://kggrove.gumroad.com) · [AI Audit Suite, $29.99](https://kggrove.gumroad.com/l/ai-audit-suite) (all three, list $44.97) · [Production Agent Ops Bundle, $19.99](https://kggrove.gumroad.com/l/production-agent-ops-bundle) (Kit 05 + Kit 06, list $29.98)
 **Launch offer (new customers)** → $5 off the Adversarial Plan Re-Teamer: **$9.99 with code `FIRST`** — first 20 uses, until 18 January 2027 · [apply it](https://kggrove.gumroad.com/l/red-team-kit/FIRST)
 
