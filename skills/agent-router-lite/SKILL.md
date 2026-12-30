@@ -86,3 +86,6 @@ It loads the policy template, classifies five sample messages, and writes draft 
 Lite is the policy, the ticket contract, and a classification demo. The **Full Kit** adds the running system: the `agent_router` Python package (policy loader, router, ticket state machine, worker loop with lock/heartbeat/outbox receipts, adapters for `local_queue`, `discord_rest`, `webhook`, and executors `mock`, `subprocess`, `codex_claude_cli`), the offline HTML status dashboard, Windows/macOS/Linux scheduler templates, a full test suite, and the T04/T08/T13 evidence document.
 
 **Full Kit →** <https://kggrove.gumroad.com/l/agent-router-kit>
+
+**Pair it with →** Multi-Bot Health & Dead-Queue Recovery Kit — the health check for the queue this router feeds: <https://kggrove.gumroad.com/l/bot-health-kit>
+**Both together →** Production Agent Ops Bundle (#05 + #06), $19.99 (vs. $29.98 separately): <https://kggrove.gumroad.com/l/production-agent-ops-bundle>

@@ -1,15 +1,23 @@
 # Graper Labs Orchestra
 
-Audit kits that give a verdict, not praise.
+Audit kits and bot kits that give a verdict, not praise.
 
-AI says the plan is promising, the agents report "done", and the reference list looks real. This
-repository holds the **free Lite versions** of three audit kits that audit each of those, the
-**Zero-Cost Bot Builder Kit** (new in v1.2) for approval-gated automation bots, the
-**Approval-Gated Agent Router Kit** (new in v1.3) that routes shared agent messages in code and
-waits for the owner before anything runs, the **Multi-Bot Health & Dead-Queue Recovery Kit** (new
-in v1.4) that turns one JSON snapshot of a bot stack into a deterministic health verdict, a live
-**Interactive 100-Point Go / Pivot / Kill Evaluator** that runs entirely in the browser, the **case study**
-of the first kit running on the author's own marketing plan, and the **landing page**.
+Six kits, two lines. Every kit ends in one verdict, not a compliment, and every Lite version is
+free — no email, no account.
+
+**Audit kits (01–03)** — for what AI drafts and nobody checks:
+- **01 Plan Review** — GO / PIVOT / KILL for a business plan, pitch deck or grant application
+- **02 Multi-Agent Ops** — SHIP / HARDEN / REBUILD for the agent team you already shipped
+- **03 Citation Audit** — CLEARED / CONDITIONAL / HOLD for the reference list
+
+**Bot & agent kits (04–06)** — for automation you run:
+- **04 Zero-Cost Bot Builder** — APPROVE / REVISE / BLOCK; approval-gated bots on tools you already have
+- **05 Approval-Gated Agent Router** — READ_ONLY / REQUIRES_APPROVAL; routes shared agent messages in code and runs the rest only on `approved: true`
+- **06 Multi-Bot Health & Dead-Queue Recovery** — OK / WARN / CRITICAL (exit 0 / 1 / 2 / 3); one JSON snapshot of a bot stack → findings, an exit code, a remediation checklist
+
+Also here: the free **Interactive 100-Point Go / Pivot / Kill Evaluator** (runs in your browser),
+the **case study** of Kit 01 scoring the author's own marketing plan 35/100 KILL, and the
+[landing page](https://kgg2512.github.io/graper-labs-orchestra/).
 
 **Start free** → [Plan Review Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/red-team-kit-lite-v1.1.zip) · [Agent Ops Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/multi-agent-ops-kit-lite-v1.1.zip) · [Citation Audit Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/citation-audit-kit-lite-v1.1.zip) · [Bot Builder Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/bot-builder-lite-v1.0.0.zip) · [Agent Router Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/agent-router-kit-lite-v1.0.0.zip) · [Stack Health Lite](https://github.com/kgg2512/graper-labs-orchestra/releases/latest/download/bot-health-kit-lite-v1.0.0.zip)
 — no email, no account.
@@ -17,15 +25,8 @@ of the first kit running on the author's own marketing plan, and the **landing p
 **Upgrade** → [Full kits, $14.99 each](https://kggrove.gumroad.com) · [AI Audit Suite, $29.99](https://kggrove.gumroad.com/l/ai-audit-suite) (all three, list $44.97) · [Production Agent Ops Bundle, $19.99](https://kggrove.gumroad.com/l/production-agent-ops-bundle) (Kit 05 + Kit 06, list $29.98)
 **Launch offer (new customers)** → $5 off the Adversarial Plan Re-Teamer: **$9.99 with code `FIRST`** — first 20 uses, until 18 January 2027 · [apply it](https://kggrove.gumroad.com/l/red-team-kit/FIRST)
 
-- **Plan Review** — GO / PIVOT / KILL
-- **Agent Ops** — SHIP / HARDEN / REBUILD
-- **Citation Audit** — CLEARED / CONDITIONAL / HOLD
-- **Bot Builder** — APPROVE / REVISE / BLOCK
-- **Agent Router** — READ_ONLY / REQUIRES_APPROVAL (one boolean gate: `approved: true`)
-- **Stack Health** — OK / WARN / CRITICAL (exit 0 / 1 / 2 / 3)
-
-Every kit scores 100 points with hard caps, so one fatal flaw cannot be averaged away by nine
-strengths, and ends with exactly one verdict.
+Each audit kit (01–03) scores 100 points with hard caps, so one fatal flaw cannot be averaged away
+by nine strengths. The bot & agent kits end in an approval verdict or an exit code instead of a score.
 
 ## Interactive 100-Point Evaluator — live browser software (free, no install)
 
@@ -126,6 +127,8 @@ writes a single-file offline HTML status dashboard.
 
 Requirements: Python 3 (standard library only; demo and tests run offline). No account, no login,
 no hosted service, no API key for the demo or tests. Routing calls no model.
+
+**Pair it with Kit 06 →** [Multi-Bot Health & Dead-Queue Recovery Kit](https://kggrove.gumroad.com/l/bot-health-kit) (new in v1.4) — the health check for the queue the router feeds: silent permission failures, a global quota breaker, fake-alive heartbeats, backlog and review freezes, live-vs-release drift. Or get both as the [Production Agent Ops Bundle (#05 + #06), $19.99](https://kggrove.gumroad.com/l/production-agent-ops-bundle) (list $29.98).
 
 ## Multi-Bot Health & Dead-Queue Recovery Kit — catch the silent failure (new in v1.4)
 
