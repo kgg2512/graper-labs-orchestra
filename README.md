@@ -24,7 +24,7 @@ the **case study** of Kit 01 scoring the author's own marketing plan 35/100 KILL
 
 Also free: [itch.io — free tools](https://graperlabsorchestra.itch.io) · [Patreon — free field notes](https://www.patreon.com/graperlabsorchestra)
 
-**Upgrade** → [Full kits, $14.99 each](https://kggrove.gumroad.com) · [AI Audit Suite, $29.99](https://kggrove.gumroad.com/l/ai-audit-suite) (all three, list $44.97) · [Production Agent Ops Bundle, $19.99](https://kggrove.gumroad.com/l/production-agent-ops-bundle) (Kit 05 + Kit 06, list $29.98)
+**Upgrade** → Free Lite → $14.99 one Full kit → $49.99 all six. [All-Access Bundle, $49.99](https://kggrove.gumroad.com/l/all-access-bundle) (all six Full kits, 141 files, list $89.94) · [Full kits, $14.99 each](https://kggrove.gumroad.com) · [AI Audit Suite, $29.99](https://kggrove.gumroad.com/l/ai-audit-suite) (all three, list $44.97) · [Production Agent Ops Bundle, $19.99](https://kggrove.gumroad.com/l/production-agent-ops-bundle) (Kit 05 + Kit 06, list $29.98)
 **Launch offer (new customers)** → $5 off the Adversarial Plan Re-Teamer: **$9.99 with code `FIRST`** — first 20 uses, until 18 January 2027 · [apply it](https://kggrove.gumroad.com/l/red-team-kit/FIRST)
 
 Each audit kit (01–03) scores 100 points with hard caps, so one fatal flaw cannot be averaged away
@@ -172,6 +172,7 @@ Read the full write-up — score table, findings, dated sources, and what it doe
 
 | Kit | What it adds | Price |
 |---|---|---|
+| [All-Access Bundle](https://kggrove.gumroad.com/l/all-access-bundle) | All six Full kits (01–06), 141 files, one purchase — list $89.94 | $49.99 (44% off) |
 | [Adversarial Plan Re-Teamer](https://kggrove.gumroad.com/l/red-team-kit) | 7 frameworks, 14 prompts, full rubric with caps, 3 worked reviews with the arithmetic, EN + KO, 9 files | $14.99 |
 | [Multi-Agent Ops Kit](https://kggrove.gumroad.com/l/multi-agent-ops-kit) | 24 failure-injection tests, role-contract templates, permission matrix, patch list, 3 worked audits, EN + KO, 11 files | $14.99 |
 | [Citation Audit Kit](https://kggrove.gumroad.com/l/citation-audit-kit) | 12 fabrication types, 12 source protocols, evidence log, corrected references, 3 worked audits, EN + KO, 10 files | $14.99 |
